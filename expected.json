@@ -1,0 +1,22 @@
+[
+  [
+    {
+      "id": "Tile",
+      "parent": "Clay"
+    },
+    {
+      "id": "Vase",
+      "parent": "Clay"
+    }
+  ],
+  [
+    {
+      "a.id": "Tile",
+      "b.parent": "Hall"
+    },
+    {
+      "a.id": "Vase",
+      "b.parent": "Hall"
+    }
+  ]
+]

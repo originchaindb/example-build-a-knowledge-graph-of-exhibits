@@ -1,0 +1,22 @@
+[
+  {
+    "id": "Vase",
+    "parent": "Clay",
+    "kind": "Object"
+  },
+  {
+    "id": "Clay",
+    "parent": "Hall",
+    "kind": "Material"
+  },
+  {
+    "id": "Hall",
+    "parent": null,
+    "kind": "Room"
+  },
+  {
+    "id": "Tile",
+    "parent": "Clay",
+    "kind": "Object"
+  }
+]
