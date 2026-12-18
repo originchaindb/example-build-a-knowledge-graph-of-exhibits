@@ -1,6 +1,6 @@
 # Build a knowledge graph of exhibits
 
-**Museum curation** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3201) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#build-a-knowledge-graph-of-exhibits)
+**Museum curation** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3201)
 
 **How does a vase lead to a room?** A knowledge graph connects facts so you can follow a trail. A curator links objects to a material, and the material to the hall that explains it.
 
